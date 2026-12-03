@@ -75,3 +75,20 @@ function EjecutarOpciones (){
 
 }
 
+const CalcularCuposOcupados = (CAPACIDAD_MAXIMA_PARQUEO,CUPOS_DISPONIBLES) => {
+    return CAPACIDAD_MAXIMA_PARQUEO - CUPOS_DISPONIBLES;
+}
+
+const calculoIngresoHora = (ocupados,VALOR_HORA) => {
+    return ocupados * VALOR_HORA;
+}
+
+function EjecutarMenu (){
+
+    if(InicioSesion()) {
+        EjecutarOpciones();
+    }else{
+        return false;
+    }
+} 
+EjecutarMenu();
